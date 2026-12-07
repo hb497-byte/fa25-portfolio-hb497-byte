@@ -7,12 +7,12 @@ image: /assets/images/actuator.png
 ---
 
 <video controls preload="metadata" width="100%"> 
-  <source src="{{ '/assets/videos/Teardown.mp4" type="video/mp4">
+  <source src="/assets/videos/Teardown.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
 <video controls preload="metadata" width="100%"> 
-  <source src="{{ '/assets/videos/FMD.mp4" type="video/mp4">
+  <source src="/assets/videos/FMD.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
