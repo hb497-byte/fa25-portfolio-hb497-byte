@@ -18,7 +18,7 @@ This project focuses on designing a non-ratcheting, horizontally indicating 3/8-
 
 The baseline design used an M42 steel handle that was 16 inches long, 0.50 inches wide, and 0.45 inches thick. At 600 in-lbf, the equivalent end load was 37.5 lbf. The hand calculations resulted in a maximum normal stress of 35.56 ksi and a deflection of 0.421 inches. The strength, fracture, and fatigue safety factors were 10.41, 1.06, and 4.22, respectively. Although the design passed the strength and fatigue requirements, it failed the deflection and fracture requirements. Its estimated weight was 1.04 pounds, and its raw material cost was $6.26.
 
-![Baseline hand calculations](assets/images/baseline_calc.heic)
+![Baseline hand calculations](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/baseline_calc.heic)
 
 [Include baseline MATLAB code and output.]
 
@@ -28,11 +28,11 @@ The baseline design was also modeled in ANSYS. The FEM analysis resulted in a ma
 
 **Normal Stress**
 
-![Baseline normal stress](assets/images/baseline_stress.png)
+![Baseline normal stress](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/baseline_stress.png)
 
 **Directional Deformation**
 
-![Baseline directional deformation](assets/images/baseline_deform.png)
+![Baseline directional deformation](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/baseline_deform.png)
 
 ### 1.2 Questions
 
@@ -54,23 +54,23 @@ The FEM analysis resulted in a load-point deflection of 0.468 inches. The hand c
 
 MATLAB was used to compare Ti-6Al-4V, 7075-T6 aluminum, and AISI 4340 steel. The revised handle remained 16 inches long but had a width of 0.45 inches and a thickness of 0.40 inches. For each material, MATLAB calculated the stress, deflection, strength safety factor, fracture safety factor, fatigue safety factor, weight, and cost. These results were then checked against the project requirements. The improved torque wrench had a 17-inch overall length and a 16-inch effective loading distance. The handle had a width of 0.45 inches and a thickness of 0.40 inches. The square drive measured approximately 0.38 inches by 0.38 inches and was positioned 1 inch from the end of the handle. A 0.01-inch fillet was added at the connection between the drive and the handle to reduce the sharp corner and lower the local stress concentration.
 
-![Improved CAD model](assets/images/dim4.png)
+![Improved CAD model](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim4.png)
 
 **Handle Dimensions**
 
-![Handle length and width](assets/images/dim3.png)
+![Handle length and width](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim3.png)
 
-![Handle thickness](assets/images/dim1.webp)
+![Handle thickness](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim1.webp)
 
 **Drive Dimensions**
 
-![Drive dimensions, location, and lower extrusion](assets/images/dim5.png)
+![Drive dimensions, location, and lower extrusion](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim5.png)
 
-![Upper drive extrusion](assets/images/dim2.png)
+![Upper drive extrusion](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim2.png)
 
 **Fillet**
 
-![Fillet radius](assets/images/dim6.png)
+![Fillet radius](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/dim6.png)
 
 #### b. Material Selection and Mechanical Properties
 
@@ -80,15 +80,15 @@ MATLAB was used to compare Ti-6Al-4V, 7075-T6 aluminum, and AISI 4340 steel. The
 
 [Describe the displacement constraint applied to the upper 0.40 inches of the drive.]
 
-![Displacement boundary condition](assets/images/displace.webp)
+![Displacement boundary condition](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/displace.webp)
 
 [Describe the 37.5 lbf force applied in the Z direction at the free end of the handle.]
 
-![Applied force](assets/images/force.png)
+![Applied force](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/force.png)
 
 #### d. FEM Normal Stress Contour
 
-![Improved normal stress](assets/images/improved_stress.png)
+![Improved normal stress](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/improved_stress.png)
 
 [Describe the normal stress distribution and stress concentration near the drive.]
 
@@ -96,11 +96,11 @@ MATLAB was used to compare Ti-6Al-4V, 7075-T6 aluminum, and AISI 4340 steel. The
 
 **Directional Deformation**
 
-![Directional deformation](assets/images/improved_deform.png)
+![Directional deformation](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/improved_deform.png)
 
 **Equivalent (von Mises) Stress**
 
-![Stress concentration close-up](assets/images/closeup_stress.png)
+![Stress concentration close-up](https://hb497-byte.github.io/fa25-portfolio-hb497-byte/assets/images/closeup_stress.png)
 
 The Ti-6Al-4V design produced a maximum normal stress of 50.0 ksi and a deflection of 1.33 inches. Its strength, fracture, and fatigue safety factors were 2.96, 3.76, and 1.78, respectively. Therefore, it passed all four mechanical requirements. The estimated weight was 0.46 pounds, and the raw material cost was $5.71. Compared with the baseline design, the proposed design was lighter, provided more deflection, and had a higher fracture safety factor. The improved design was modeled in ANSYS with the drive region constrained and a 37.5-lbf force applied at the opposite end. The FEM analysis resulted in a maximum normal stress of 351.88 ksi and a load-point deflection of 1.416 inches. The analytical calculations predicted a stress of 50.0 ksi and a deflection of 1.33 inches. The FEM deflection was approximately 6% higher than the analytical result, showing reasonable agreement. However, the FEM stress was much higher than the analytical result. The maximum stress occurred at the connection between the square drive and the handle. This location produced a severe local stress concentration that was not included in the simplified beam calculations. The FEM stress also exceeded the 148-ksi yield strength of Ti-6Al-4V, indicating that the connection geometry would need to be revised.
 
